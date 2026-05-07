@@ -1,0 +1,12 @@
+{
+  "name": "csv-column-summary-tool",
+  "version": "1.0.0",
+  "description": "A lightweight CSV column summary tool with type inference",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.ts"
+  },
+  "devDependencies": {},
+  "license": "MIT"
+}
